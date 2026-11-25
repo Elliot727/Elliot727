@@ -21,7 +21,6 @@ Swift first. Design-aware iOS and web. Computer vision in Go when the problem is
 - **[NetworkKit](https://github.com/Elliot727/NetworkKit)** — typed Swift networking. No retry soup, no middleware maze. Endpoint in, decoded value out.
 - **[GoCVKit](https://github.com/Elliot727/gocvkit)** — production-ready OpenCV for Go. Pre-allocated pipelines, hot-reload config, strict resource safety.
 - **[ShutterSync](https://github.com/Elliot727/ShutterSync)** — pulls photos off a camera, renames from EXIF, files them by date. Go, native macOS picker.
-- **[NoteWorthy Nonsense](https://github.com/Elliot727/noteworthynonsense)** — local AI that turns study notes into Chad & Brad podcast episodes. Fully offline.
 
 **Apps**
 
