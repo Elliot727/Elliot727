@@ -2,7 +2,7 @@
 
 I build product interfaces end to end, and the systems that sit underneath them.
 
-Swift first. Design-aware iOS and web. Computer vision in Go when the problem is a camera, not a screen.
+iOS, web, and the systems under both. Swift for the apps. TypeScript when the design is the product. Go when the problem is a camera, a board, or a pipeline.
 
 **[designbyelliot.studio](https://designbyelliot.studio)** · [elliot@designbyelliot.studio](mailto:elliot@designbyelliot.studio) · [@madebyelliot](https://x.com/madebyelliot)
 
@@ -10,22 +10,24 @@ Swift first. Design-aware iOS and web. Computer vision in Go when the problem is
 
 ## Now
 
-- **[NetworkKit](https://github.com/Elliot727/NetworkKit)** — Swift 6 networking with no personality disorder. Describe an `Endpoint`, execute it, validate the status, decode the body. That's the whole product.
+- **[Pip](https://github.com/Elliot727/Pip)** — backgammon training. SvelteKit for the board, Go for the rules, the search, and the ratings.
+- **[Compact Design](https://github.com/Elliot727/Compact-Design)** — a JSON design language. Validate it, then draw native Figma layers or one HTML page.
 - Client work through [Design by Elliot](https://designbyelliot.studio) — iOS and web that look intentional and ship clean
-- Maintaining **[GoCVKit](https://github.com/Elliot727/gocvkit)** — production OpenCV pipelines for Go, without the boilerplate
 
 ## Selected work
 
 **Open source**
 
-- **[NetworkKit](https://github.com/Elliot727/NetworkKit)** — typed Swift networking. No retry soup, no middleware maze. Endpoint in, decoded value out.
-- **[GoCVKit](https://github.com/Elliot727/gocvkit)** — production-ready OpenCV for Go. Pre-allocated pipelines, hot-reload config, strict resource safety.
-- **[ShutterSync](https://github.com/Elliot727/ShutterSync)** — pulls photos off a camera, renames from EXIF, files them by date. Go, native macOS picker.
+- **[Compact Design](https://github.com/Elliot727/Compact-Design)** — one JSON document for canvases, tokens, components, and prototypes. The language stays free of Figma. Adapters do the drawing.
+- **[GoCVKit](https://github.com/Elliot727/gocvkit)** — production OpenCV for Go. Pre-allocated pipelines, hot-reload config, and a bad config that fails with an error instead of a segfault.
+- **[NetworkKit](https://github.com/Elliot727/NetworkKit)** — typed Swift 6 networking. Describe an `Endpoint`, execute it, validate the status, decode the body. No retry soup, no middleware maze.
+- **[Pip](https://github.com/Elliot727/Pip)** — deliberate practice for players who already know the rules. Analysis, quizzes, and a bot ladder.
 
 **Apps**
 
-- **[Krow](https://apps.apple.com/gb/app/krow/id6657987723)** — places and wayfinding. MapKit, filters, walk guidance that stays out of the map's way.
-- **[Nada](https://apps.apple.com/gb/app/nada/id6742335236)** — a deliberately quiet todo app. The list is the product.
+- **[Krow](https://apps.apple.com/gb/app/krow/id6657987723)** — places, without the noise. A list you can scan, then one direction when you are already walking.
+- **[Wraith](https://apps.apple.com/us/app/wraith-your-prs-already-run/id6820531851)** — your fastest times, from Apple Health. The time stays on the screen.
+- **[Nada](https://apps.apple.com/gb/app/nada/id6742335236)** — a deliberately quiet todo app. Gestures, and almost nothing else.
 
 ## How I work
 
@@ -35,7 +37,7 @@ On product work: weekly builds you can tap, honest tradeoffs, and UI that doesn'
 
 ## Stack
 
-Swift / SwiftUI · Go · TypeScript · Python · OpenCV · Figma
+Swift / SwiftUI · Go · TypeScript · SvelteKit · Astro · OpenCV · Figma
 
 ---
 
