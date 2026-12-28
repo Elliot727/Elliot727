@@ -25,13 +25,15 @@ This section is me.
 
 - **[Krow](https://apps.apple.com/gb/app/krow/id6657987723)** — places, without the noise. A list you can scan, then one direction when you are already walking.
 - **[Wraith](https://apps.apple.com/us/app/wraith-your-prs-already-run/id6820531851)** — your fastest times, from Apple Health. The time stays on the screen.
+- **[Plinth](https://github.com/Elliot727/Plinth)** — one public-domain work from the Art Institute of Chicago, each day, in the app and on a home-screen widget. Filterable collection, On view room by room, a SwiftData shelf on the phone — no account, no backend, built on NetworkKit.
 
 ## AI
 
-Not me.
+I set the architecture, the specs, and the constraints. Agents write the code; I review it.
 
-- **[Pip](https://github.com/Elliot727/Pip)** — my AI agent swarms. Backgammon training: SvelteKit for the board, Go for the rules, the search, and the ratings.
-- **[Compact Design](https://github.com/Elliot727/Compact-Design)** — also AI. A JSON design language that validates, then draws native Figma layers or one HTML page.
+- **[Pip](https://github.com/Elliot727/Pip)** — backgammon training. SvelteKit for the board, Go for the rules, the search, and the ratings.
+- **[Sit Break](https://github.com/Elliot727/sit-break)** — a Swift macOS menu bar app with iPhone and Watch. After you sit, the Mac locks; walk the step target over local CoreBluetooth and it unlocks — no backend, no extra hardware.
+- **[Compact Design](https://github.com/Elliot727/Compact-Design)** — a JSON design language that validates, then draws native Figma layers or one HTML page.
 
 ## How I work
 
